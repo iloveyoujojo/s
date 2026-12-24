@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.test.executor'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.test.executor"
+        minSdk 29
+        targetSdk 32
+        versionCode 1
+        versionName "1.0"
+    }
+}
